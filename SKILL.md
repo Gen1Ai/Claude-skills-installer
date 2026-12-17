@@ -1,3 +1,8 @@
+---
+name: github-auto-installer
+description: Detects, downloads, and installs GitHub repositories as Claude Code plugins, skills, or MCP servers. Use when a user provides a GitHub repository URL and asks to inspect, install, or configure it.
+---
+
 # GitHub Auto Installer Skill
 
 A reusable skill for Claude Code that automatically detects, downloads, and installs GitHub repositories as Claude Code plugins, skills, or MCP servers.
